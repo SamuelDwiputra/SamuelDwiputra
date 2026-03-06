@@ -1,9 +1,9 @@
 # 👋 Hi there, I'm Samuel Dwiputra
 
 🎓 Undergraduate student at **Binus University**  
-🍏 Currently a **Learner at Apple Developer Academy | Cohort 8**  
+🍏 Previously a **Learner at Apple Developer Academy | Cohort 8**  
 💻 Web Developer turned **iOS Engineer in training**  
-
+👨‍💻 Currently trying to pursue a career in iOS Development
 ---
 
 ## 🚀 About Me
@@ -27,17 +27,17 @@ I'm a passionate and curious developer with a strong foundation in **web develop
 
 ## 🛠 Projects
 
+### 🎤 Pichy  
+An AI Powered iOS app that lets users record and practice their presentation skills and practice QnA sessions while giving them analytical feedback(content feedback and delivery feedback).
+Tech: `SwiftUI`, `AVFoundation`, `AssemblyAI`, `Claude API`, `Firebase`
+> Built as Final Project of Apple Developer Academy with a focus on market ready app.
+> 
 ### 🗑️ BinGo — Smart Waste Classifier  
 An iPad app that uses machine learning to classify waste items using the camera in real-time. Built with `SwiftUI`, powered by `CreateML`, and fully offline.  
 - Image classification into categories like organic and inorganic  
 - Real-time predictions using on-device `.mlmodel`  
 - Built using `MVVM`, `SwiftLint`, and trained on TrashNet + RealWaste datasets  
 > Built as part of Apple Developer Academy project with a focus on sustainability and clean architecture.
-
-### 🍱 KastuGo  
-An iOS meal-ordering app for a food service brand (Kasturi), enabling multiple users to place group orders using a single iPhone.  
-Tech: `SwiftUI`, `SwiftData`, `PDFKit`
-> Built as part of Apple Developer Academy project with a focus on native components and getting started with Swift.
 
 ### 🌿 GrowHub  
 A Laravel-based web platform for ordering plants and landscaping/gardening services from multiple sellers.  
