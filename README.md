@@ -37,7 +37,7 @@ An iPad app that uses machine learning to classify waste items using the camera 
 - Image classification into categories like organic and inorganic  
 - Real-time predictions using on-device `.mlmodel`  
 - Built using `MVVM`, `SwiftLint`, and trained on TrashNet + RealWaste datasets  
-> Built as part of Apple Developer Academy project with a focus on sustainability and clean architecture.
+> Built as part of Apple Developer Academy project with a focus on machine learning and clean architecture.
 
 ### 🌿 GrowHub  
 A Laravel-based web platform for ordering plants and landscaping/gardening services from multiple sellers.  
