@@ -2,20 +2,20 @@
 
 🎓 Undergraduate student at **Binus University**  
 🍏 Previously a **Learner at Apple Developer Academy | Cohort 8**  
-💻 Web Developer turned **iOS Engineer in training**  
-👨‍💻 Currently trying to pursue a career in iOS Development
+💻 Web Developer turned **iOS Engineer**  
+👨‍💻 Pursuing a career in iOS Development
 ---
 
 ## 🚀 About Me
 
-I'm a passionate and curious developer with a strong foundation in **web development** and a growing focus in **iOS app development**. Currently studying at **Binus University** and expanding my skills at the **Apple Developer Academy**, I'm driven to build digital solutions that are clean, user-friendly, and meaningful.
+I get even more curious in iOS Development the more I dwell in it, getting hands on experience at work and seeing the wide field of iOS Engineering have piqued my interest even more. I'm interested in the CI/CD aspects, cybersecurity, and how to design a scalable project. It's one thing to make something, but another to maintain it. 
 
 ---
 
 ## 🧰 Tech Stack
 
 **Currently Working With:**
-- `Swift`, `SwiftUI`
+- `Swift`, `RxSwift`, `RxFlow`, `SnapKit`, `SwiftUI`
   
 **Previously Worked With:**
 - `JavaScript`, `React.js`, `Laravel`, `PHP`, `Firebase`, `MySQL`, `Java`
